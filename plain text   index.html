@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Agrinho 2026</title>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#dff5d8;
+}
+button{
+    padding:10px;
+    margin:10px;
+    font-size:18px;
+}
+</style>
+</head>
+<body>
+
+<h1>🌱 Agro Forte, Futuro Sustentável 🌱</h1>
+
+<h2>Produção: <span id="producao">50</span></h2>
+<h2>Sustentabilidade: <span id="sust">50</span></h2>
+
+<button onclick="acao(10,10)">
+🌾 Plantar Culturas Diversificadas
+</button>
+
+<button onclick="acao(15,5)">
+💧 Irrigação Eficiente
+</button>
+
+<button onclick="acao(0,20)">
+🌳 Plantar Árvores
+</button>
+
+<button onclick="acao(25,-20)">
+☣️ Uso Excessivo de Agrotóxicos
+</button>
+
+<script>
+let producao = 50;
+let sust = 50;
+
+function acao(p,s){
+    producao += p;
+    sust += s;
+
+    document.getElementById("producao").innerHTML = producao;
+    document.getElementById("sust").innerHTML = sust;
+
+    if(producao >= 100 && sust >= 70){
+        alert("🏆 Você venceu! Agro forte e sustentável!");
+    }
+
+    if(sust <= 0){
+        alert("❌ O meio ambiente foi prejudicado!");
+    }
+}
+</script>
+
+</body>
+</html> 
